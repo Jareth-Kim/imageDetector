@@ -7,12 +7,13 @@ Jareth Kim
 11/23/2026
  
 Any comments/ credits etc....
+initial template by janell baxter
 
 -->
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Janell's Detect the Subject in an Image</title>
+    <title>image the tector</title>
     <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.14.0/dist/tf.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.0"></script>
     <!-- link to the style sheet -->
@@ -22,15 +23,17 @@ Any comments/ credits etc....
   <body>
     <nav></nav>
     <main>
-      <h1>Subject Matter Detection Application</h1>
+      <h1>what is this thing</h1>
       <section id="droparea">
-        <div id="dropzone">Drop image here or click to choose an image from your harddrive</div>
+        <div id="dropzone">put an image here and we'll guess what that thing is</div>
         <input type = "file" id="imageInput" accept="image/*" style="display:none;">
-        <img id="preview" width="300" style="display:none; margin-top:10px:">
-        <p id="result">Loading model ... </p>
+        
  
       </section>
       <section id="output">
+	<img id="preview" width="300" style="display:none; margin-top:10px:">
+	<br>
+        <p id="result">Loading model ... </p>
  
   
       </section>
