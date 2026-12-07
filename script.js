@@ -12,12 +12,12 @@
 let model = null;
 
 async function loadModel() {
-  document.getElementById("result").textContent = "Loading model...";
+  document.getElementById("result").textContent = "loading";
 
   model = await mobilenet.load();
 
   document.getElementById("result").textContent =
-    "Model ready! Choose an image.";
+    "put image here";
 }
 
 // Load the model when the page opens
@@ -34,17 +34,17 @@ async function analyzeImage() {
 
   // Check if the model is ready
   if (!model) {
-    result.textContent = "Please wait. Model is loading...";
+    result.textContent = "horse holder (you)";
     return;
   }
 
   // Check if an image was selected
   if (!img.src) {
-    result.textContent = "Please choose an image first.";
+    result.textContent = "image please";
     return;
   }
 
-  result.textContent = "Analyzing image...";
+  result.textContent = "theonking";
 
   // Ask the AI model to recognize the image
   const predictions = await model.classify(img);
@@ -58,7 +58,7 @@ async function analyzeImage() {
       "Subject: " + subject +
       " (Confidence: " + confidence.toFixed(1) + "%)";
   } else {
-    result.textContent = "Could not recognize the image.";
+    result.textContent = "i dunno";
   }
 }
 
